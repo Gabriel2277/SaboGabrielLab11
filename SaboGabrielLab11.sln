@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebAPI", "WebAPI\WebAPI.csproj", "{DBBC0C7D-7FAE-435C-9999-5A335973519C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SaboGabrielLab11", "SaboGabrielLab11\SaboGabrielLab11.csproj", "{337041CE-6294-45DD-9B62-51E1CB783321}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DBBC0C7D-7FAE-435C-9999-5A335973519C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBBC0C7D-7FAE-435C-9999-5A335973519C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBBC0C7D-7FAE-435C-9999-5A335973519C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBBC0C7D-7FAE-435C-9999-5A335973519C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{337041CE-6294-45DD-9B62-51E1CB783321}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{337041CE-6294-45DD-9B62-51E1CB783321}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{337041CE-6294-45DD-9B62-51E1CB783321}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{337041CE-6294-45DD-9B62-51E1CB783321}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{337041CE-6294-45DD-9B62-51E1CB783321}.Release|Any CPU.Build.0 = Release|Any CPU
+		{337041CE-6294-45DD-9B62-51E1CB783321}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F9BDD1E5-46FA-46A5-BB59-AB7E29E891D9}
+	EndGlobalSection
+EndGlobal
